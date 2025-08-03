@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <link rel="stylesheet" href="9a.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="hayal-box">
+    <audio src="TESTO TAYLAN ZİYARET MÜZİĞİ.mp3"controls autoplay loop></audio>
+</div>
+    <header>
+        9/A grubu neto hosgeldiniz 
+    </header>
+    <div class="hayal-box">
+<p><span class="money-symbol">👺</span> eren</p>
+<p><span class="money-symbol">🚝</span> berkecan</p>
+<p><span class="money-symbol">🦕</span> abdurrahman</p>
+<p><span class="money-symbol">😎</span> yahya</p>
+<p><span class="money-symbol">🦅</span> berkay</p>
+<p><span class="money-symbol">🕋💸💲💰</span> kadir</p>
+<p><span class="money-symbol">😁</span>efe</p>
+<p><span class="money-symbol">🤡</span> omer cilik</p>
+<p><span class="money-symbol">👺</span> omer yigit</p>
+<p><span class="money-symbol">👺</span> abdullselam</p>
+    </div>
+<button onclick="showGallery()">bizim sınıf</button>
+
+<section class="vitrin" id="gallery" style="display:none;">
+  <img src="IMG_20250405_201222_143.jpg" alt="9a" />
+  <img src="IMG_20250405_201225_233.jpg" alt="9a" />
+  <img src="IMG_20250803_154001.jpg" alt="9a" />
+</section>
+<script>
+  // Sayfa yüklendiğinde müzik başlasın
+  window.addEventListener("DOMContentLoaded", () => {
+    document.body.addEventListener("click", () => {
+      document.getElementById("music").play();
+    }, { once: true });
+  });
+
+  function showGallery() {
+    const galeri = document.getElementById("gallery");
+    galeri.style.display = "flex";
+    document.getElementById("effect").play();
+  }
+</script>
+</body>
+</html>
